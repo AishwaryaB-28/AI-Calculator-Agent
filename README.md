@@ -4,7 +4,7 @@ A Python AI agent built with LangChain, LangGraph, and Groq (`openai/gpt-oss-120
 
 Installation:
 
-1. cd project1
+1. cd ai_calculator_agent
 2. Install dependencies using uv
 3. Setup your environment variable, copy `.env.example` to `.env` and add your free API key from [Groq Console].
 4. Run
