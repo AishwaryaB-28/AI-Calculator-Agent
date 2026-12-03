@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Hide secret API keys
+.env
+
+# Ignore virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
